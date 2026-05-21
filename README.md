@@ -66,8 +66,8 @@ Trabajo bajo metodologías ágiles y tengo experiencia en validación de datos c
 
 ## 🎓 Educación  
 
-🎓 Ingeniería en Tecnología de Software – UANL  
-🎓 Técnico Administrador de Sistemas  
+🎓 Ingeniería en Tecnología de Software – Facultad de Ingeniería Mecánica y Eléctrica
+🎓 Técnico Administrador de Sistemas - Centro Internacional de Sistemas Computacionales
 
 ---
 
