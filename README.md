@@ -3,81 +3,81 @@
 Hi! I'm **Diana Iveth Rodríguez Sánchez** 👋  
 **QA Automation Engineer | Software Quality Specialist**  
 
-📍 Monterrey, Nuevo León, México  
+📍 Monterrey, Nuevo León, Mexico  
 
 ---
 
-## 🧠 Perfil profesional  
-Ingeniera en Tecnología de Software con +4 años de experiencia en aseguramiento de calidad, automatización de pruebas y validación de sistemas web, móviles y APIs.  
+## 🧠 Professional Profile  
+Software Engineering graduate with 4+ years of experience in quality assurance, test automation, and validation of web, mobile, and API systems.  
 
-Me especializo en diseñar estrategias de testing, automatizar pruebas y detectar defectos críticos de forma temprana para mejorar la estabilidad de los productos.  
+I specialize in designing testing strategies, automating test cases, and detecting critical defects early to improve product stability.  
 
-Trabajo bajo metodologías ágiles y tengo experiencia en validación de datos con SQL y pruebas de APIs.  
+I work under agile methodologies and have experience in data validation using SQL and API testing.  
 
 ---
 
 ## ⚙️ Skills  
 
-- 🧪 Automatización: Katalon, Tosca  
-- ✅ Testing: funcional, regresión, integración, smoke  
+- 🧪 Automation: Katalon, Tosca  
+- ✅ Testing: functional, regression, integration, smoke  
 - 🔌 APIs: Postman  
-- 🗄️ Bases de datos: SQL Server, Oracle  
-- 🧩 Gestión: Azure DevOps
-- 🔁 Metodologías: Scrum  
+- 🗄️ Databases: SQL Server, Oracle  
+- 🧩 Management: Azure DevOps  
+- 🔁 Methodologies: Scrum  
 - 🔧 Tools: Visual Studio, VS Code  
-- 🐙 Versionamiento: GitHub  
-- 🤖 Testing con IA  
-- 📋 Análisis de requerimientos  
+- 🐙 Version Control: GitHub  
+- 🤖 AI Testing  
+- 📋 Requirements Analysis  
 
 ---
 
-## 💼 Experiencia  
+## 💼 Experience  
 
-### 🏢 Yomp! (2021 – Actualidad)  
+### 🏢 Yomp! (2021 – Present)  
 **QA Automation Engineer**  
 
-- Diseño y ejecución de pruebas funcionales, regresión e integración  
-- Automatización con Katalon y Tosca  
-- Validación de APIs (Postman) y datos con SQL  
-- Detección de defectos críticos antes de producción  
-- Análisis de historias de usuario y criterios de aceptación  
-- Testing de soluciones con inteligencia artificial  
+- Design and execution of functional, regression, and integration tests  
+- Test automation using Katalon and Tosca  
+- API validation (Postman) and data validation with SQL  
+- Detection of critical defects before production  
+- Analysis of user stories and acceptance criteria  
+- Testing AI-based solutions  
 
 ---
 
 ### 🏢 Idealease de México (2019 – 2021)  
-**Desarrolladora / QA**  
+**Developer / QA**  
 
-- Desarrollo de aplicaciones móviles y web  
-- Ejecución de pruebas funcionales y técnicas  
-- Identificación y solución de defectos  
-- Análisis de datos y KPIs  
+- Development of mobile and web applications  
+- Execution of functional and technical testing  
+- Identification and resolution of defects  
+- Data analysis and KPIs  
 
 ---
 
 ### 🏢 Daltile México (2018 – 2019)  
-**Analista de Datos / BI**  
+**Data Analyst / BI**  
 
-- Análisis de datos con SQL y Oracle  
-- Desarrollo de reportes en Power BI y QlikView  
-- Participación en Data Warehouse  
-
----
-
-## 🎓 Educación  
-
-🎓 Ingeniería en Tecnología de Software – Facultad de Ingeniería Mecánica y Eléctrica
-🎓 Técnico Administrador de Sistemas - Centro Internacional de Sistemas Computacionales
+- Data analysis using SQL and Oracle  
+- Report development in Power BI and QlikView  
+- Participation in Data Warehouse projects  
 
 ---
 
-## 📜 Certificaciones  
+## 🎓 Education  
+
+🎓 Software Engineering – Faculty of Mechanical and Electrical Engineering  
+🎓 Systems Administration Technician – Centro Internacional de Sistemas Computacionales  
+
+---
+
+## 📜 Certifications  
 
 - 🎖️ Tricentis Tosca Automation Specialist (2026)  
-- 🤖 Testing con IA (2026)  
+- 🤖 AI Testing (2026)  
 - ☁️ Azure DevOps (2024)  
-- 🔄 Scrum Avanzado (2024)  
-- 📊 Ciencia de Datos (2023)  
+- 🔄 Advanced Scrum (2024)  
+- 📊 Data Science (2023)  
 
 ---
 
@@ -91,28 +91,28 @@ Trabajo bajo metodologías ágiles y tengo experiencia en validación de datos c
 
 ---
 
-## 🌎 Idiomas  
+## 🌎 Languages  
 
-🇬🇧 Inglés (B1/B2)  
-- Lectura técnica ✔️  
-- Escritura ✔️  
-- Conversación en progreso  
-
----
-
-## 🏆 Logros  
-
-- 🚀 Reducción de defectos en producción  
-- ⚡ Mejora en tiempos de testing gracias a automatización  
-- 🤖 Participación en validación de soluciones con IA  
+🇬🇧 English (B1/B2)  
+- Technical reading ✔️  
+- Writing ✔️  
+- Conversational skills in progress  
 
 ---
 
-## 📄 Publicación  
+## 🏆 Achievements  
+
+- 🚀 Reduction of production defects  
+- ⚡ Improved testing times through automation  
+- 🤖 Participation in validation of AI-based solutions  
+
+---
+
+## 📄 Publication  
 
 📚 *A Practical Approach to Virtual Reality in Different Development Engines*  
 Daena Journal (2020)  
 
 ---
 
-⭐ Siempre buscando mejorar la calidad del software y aprender nuevas tecnologías
+⭐ Always seeking to improve software quality and learn new technologies  
