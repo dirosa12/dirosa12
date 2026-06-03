@@ -66,8 +66,8 @@ I work under agile methodologies and have experience in data validation using SQ
 
 ## 🎓 Education  
 
-🎓 Software Engineering – Facultad de Ingeniería Mecánica y Electrica 
-🎓 Systems Administration Technician – Centro Internacional de Sistemas Computacionales  
+-🎓 Software Engineering – Facultad de Ingeniería Mecánica y Electrica 
+-🎓 Systems Administration Technician – Centro Internacional de Sistemas Computacionales  
 
 ---
 
